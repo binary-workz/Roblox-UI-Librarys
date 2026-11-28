@@ -1,19 +1,19 @@
 # VindUI Reborn
 
-[Archived source](https://github.com/Xyraniz/VaultUI/tree/main/Libraries/VindUI-Reborn) · [Original project](https://github.com/Skinny-yz/VVind-UI) · [Archived raw source](https://raw.githubusercontent.com/Xyraniz/VaultUI/main/Libraries/VindUI-Reborn/source.lua)
+[Source](source/Library.luau) · [Attribution](source/NOTICE.md) · [Archived source](https://github.com/Xyraniz/VaultUI/tree/main/Libraries/VindUI-Reborn) · [Original project](https://github.com/Skinny-yz/VVind-UI) · [Raw source](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/VindUI-Reborn/source/Library.luau)
 
 [Preview image](https://i.postimg.cc/5tWZJV3V/image.png)
 
 ## Source and license
 
-External reference only. No redistribution license was found in VaultUI or the original VVind-UI repository at the time of addition. The code is not mirrored here. Original Vind UI is attributed in the archived source to @s_e6; the Reborn project is maintained by Skinny-yz. This guide targets the archived version (internal version 2.7.7, blob `83257f03827b8e4e811b319efaadc2697bbe7099`). External fonts and icons may be requested by the library.
+This repository hosts the unmodified VaultUI source snapshot. No standalone upstream license was found; see the [attribution notice](source/NOTICE.md). Original Vind UI is attributed in the archived source to @s_e6; the Reborn project is maintained by Skinny-yz. This guide targets the archived version (internal version 2.7.7, blob `83257f03827b8e4e811b319efaadc2697bbe7099`). External fonts and icons may be requested by the library.
 
 ## Complete starter menu
 
 The source must be reviewed before running in an authorized Luau environment. Right Control toggles visibility and Right Shift unloads the interface. The example uses UI controls only.
 
 ```lua
-local UI = loadstring(game:HttpGet("https://raw.githubusercontent.com/Xyraniz/VaultUI/main/Libraries/VindUI-Reborn/source.lua"))()
+local UI = loadstring(game:HttpGet("https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/VindUI-Reborn/source/Library.luau"))()
 UI:SetScaleRange(0.8, 1.15)
 UI:SetBlurEnabled(true)
 

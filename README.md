@@ -15,9 +15,9 @@ A collection of hosted Roblox UI libraries with standalone, source-specific docu
 | WindUI | [Read guide](WindUI/README.md) | [library.lua](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/WindUI/src/library.lua) | [LICENSE](WindUI/src/LICENSE) | [Upstream](https://github.com/Footagesus/WindUI) |
 | Hirimi | [Read guide](Hirimi/README.md) | [library.lua](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Hirimi/src/library.lua) | [LICENSE](Hirimi/src/LICENSE) | [Upstream](https://github.com/teribu/Hirimi-Library) |
 | OasisUI | [Read guide](OasisUI/README.md) | [library.lua](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/OasisUI/src/library.lua) | [LICENSE](OasisUI/src/LICENSE) | [Upstream](https://github.com/Mold53/OasisUI) |
-| FlowUI (external only) | [Read guide](FlowUI/README.md) | [Upstream source](https://github.com/deathstrat/FlowUI/blob/main/Source.luau) | Redistribution permission unverified | [Upstream](https://github.com/deathstrat/FlowUI) |
+| FlowUI | [Read guide](FlowUI/README.md) | [Library.luau](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/FlowUI/source/Library.luau) | [NOTICE.md](FlowUI/source/NOTICE.md) | [Upstream](https://github.com/deathstrat/FlowUI) |
 | MacLib | [Read guide](MacLib/README.md) | [Library.luau](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/MacLib/source/Library.luau) | [LICENSE](MacLib/source/LICENSE) | [Upstream](https://github.com/biggaboy212/Maclib) |
-| VindUI Reborn (external only) | [Read guide](VindUI-Reborn/README.md) | [Archived source](https://raw.githubusercontent.com/Xyraniz/VaultUI/main/Libraries/VindUI-Reborn/source.lua) | Redistribution permission unverified | [Upstream](https://github.com/Skinny-yz/VVind-UI) |
+| VindUI Reborn | [Read guide](VindUI-Reborn/README.md) | [Library.luau](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/VindUI-Reborn/source/Library.luau) | [NOTICE.md](VindUI-Reborn/source/NOTICE.md) | [Upstream](https://github.com/Skinny-yz/VVind-UI) |
 
 ## Fluent fork lineage
 
@@ -56,15 +56,14 @@ The former `LibraryName/Library.luau` paths have moved to `LibraryName/source/Li
 
 WindUI, Hirimi and OasisUI use `src/library.lua` and `src/LICENSE` within their respective directories instead of the `source/` layout above.
 
-FlowUI and VindUI Reborn are external references only; no local source or license is provided for either.
 
 ## Source and attribution
 
 - MacLib: unmodified VaultUI source snapshot with the original project's MIT license.
-- VindUI Reborn: documented external reference to the VaultUI snapshot; redistribution permission unverified.
+- VindUI Reborn: unmodified VaultUI source snapshot with attribution notice.
 
 - OasisUI: complete upstream v1.9.1 bundle with original MIT license.
-- FlowUI: restored OuroFlow source is referenced externally; redistribution permission is unverified.
+- FlowUI: unmodified restored OuroFlow source snapshot with attribution notice.
 - Hirimi: complete upstream v1.0.0 release bundle with original MIT license; the optional addons are not included.
 - WindUI: complete unmodified upstream v1.6.66 bundle with original MIT license.
 - Fluent: original Dawid Scripts 1.1.0 modules assembled into a standalone bundle, rather than the exact release artifact.

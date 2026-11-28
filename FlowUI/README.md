@@ -1,21 +1,21 @@
 # FlowUI
 
-[Restored upstream project](https://github.com/deathstrat/FlowUI) · [Upstream source](https://github.com/deathstrat/FlowUI/blob/main/Source.luau) · [Upstream reference](https://github.com/deathstrat/FlowUI/blob/main/README.md)
+[Source](source/Library.luau) · [Attribution](source/NOTICE.md) · [Raw source](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/FlowUI/source/Library.luau) · [Restored upstream project](https://github.com/deathstrat/FlowUI) · [Upstream source](https://github.com/deathstrat/FlowUI/blob/main/Source.luau) · [Upstream reference](https://github.com/deathstrat/FlowUI/blob/main/README.md)
 
 ## Source and licensing status
 
-FlowUI is a restored copy of OuroFlow, originally published by joustingmatch as `joustingmatch/-3`, according to the restoration's README. That original repository was deleted. Neither the restored repository nor its source header provides a redistribution license. This entry is documentation and an external reference only: no source is mirrored here, and no license is asserted. Obtain permission from the original rights holder before redistribution.
+FlowUI is a restored copy of OuroFlow, originally published by joustingmatch as `joustingmatch/-3`, according to the restoration's README. The original repository was deleted. This repository hosts the unmodified restored source; original attribution is retained in the source and [notice](source/NOTICE.md). No standalone upstream license was found.
 
 ## Getting started
 
-The upstream loader below points directly to the restored repository, not a local mirror. The loader requires an authorized Luau environment with HTTP and dynamic compilation support. Review third-party source before running it. Examples are UI-only and source-reviewed, not runtime-tested.
+The loader below uses the source hosted in this repository. The loader requires an authorized Luau environment with HTTP and dynamic compilation support. Review third-party source before running it. Examples are UI-only and source-reviewed, not runtime-tested.
 
 ## Complete starter menu
 
 Right Control toggles visibility; Right Shift destroys the window.
 
 ```lua
-local UI = loadstring(game:HttpGet("https://raw.githubusercontent.com/deathstrat/FlowUI/main/Source.luau"))()
+local UI = loadstring(game:HttpGet("https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/FlowUI/source/Library.luau"))()
 local Window = UI:CreateWindow({
     Name = "FlowUI Preview", LoadingSubtitle = "UI Demo",
     Size = UDim2.fromOffset(760, 520),
@@ -85,4 +85,4 @@ Window:SetKeybind("RightControl")
 
 The starter disables configuration saving and does not download custom fonts explicitly. Optional assets and other upstream dependencies may require network access. Disconnect custom input listeners before unloading. If a user closes the window independently, the example's input listener may remain until Right Shift is pressed.
 
-The upstream source URL may change or disappear. A local bundle can be added only after redistribution permission is verified.
+The library source is mirrored here. Optional network dependencies are still present in the original source, including external icons and fonts, a region lookup through ipinfo.io, and Roblox server-list requests.
