@@ -14,6 +14,8 @@ A collection of hosted Roblox UI libraries with standalone, source-specific docu
 | Mercury | [Read guide](Mercury/README.md) | [Library.luau](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Mercury/source/Library.luau) | [NOTICE.md](Mercury/source/NOTICE.md) | [Upstream](https://github.com/deeeity/mercury-lib) |
 | WindUI | [Read guide](WindUI/README.md) | [library.lua](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/WindUI/src/library.lua) | [LICENSE](WindUI/src/LICENSE) | [Upstream](https://github.com/Footagesus/WindUI) |
 | Hirimi | [Read guide](Hirimi/README.md) | [library.lua](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Hirimi/src/library.lua) | [LICENSE](Hirimi/src/LICENSE) | [Upstream](https://github.com/teribu/Hirimi-Library) |
+| OasisUI | [Read guide](OasisUI/README.md) | [library.lua](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/OasisUI/src/library.lua) | [LICENSE](OasisUI/src/LICENSE) | [Upstream](https://github.com/Mold53/OasisUI) |
+| FlowUI (external only) | [Read guide](FlowUI/README.md) | [Upstream source](https://github.com/deathstrat/FlowUI/blob/main/Source.luau) | Redistribution permission unverified | [Upstream](https://github.com/deathstrat/FlowUI) |
 
 ## Fluent fork lineage
 
@@ -50,10 +52,14 @@ LibraryName/
 
 The former `LibraryName/Library.luau` paths have moved to `LibraryName/source/Library.luau`. Update existing loaders accordingly. The former `Soluna/` directory is now `Fluent-Soluna/`; its raw source URL has changed.
 
-WindUI and Hirimi use `src/library.lua` and `src/LICENSE` within their respective directories instead of the `source/` layout above.
+WindUI, Hirimi and OasisUI use `src/library.lua` and `src/LICENSE` within their respective directories instead of the `source/` layout above.
+
+FlowUI is an external reference only; no local source or license is provided.
 
 ## Source and attribution
 
+- OasisUI: complete upstream v1.9.1 bundle with original MIT license.
+- FlowUI: restored OuroFlow source is referenced externally; redistribution permission is unverified.
 - Hirimi: complete upstream v1.0.0 release bundle with original MIT license; the optional addons are not included.
 - WindUI: complete unmodified upstream v1.6.66 bundle with original MIT license.
 - Fluent: original Dawid Scripts 1.1.0 modules assembled into a standalone bundle, rather than the exact release artifact.
