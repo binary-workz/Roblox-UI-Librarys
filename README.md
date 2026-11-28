@@ -16,6 +16,8 @@ A collection of hosted Roblox UI libraries with standalone, source-specific docu
 | Hirimi | [Read guide](Hirimi/README.md) | [library.lua](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Hirimi/src/library.lua) | [LICENSE](Hirimi/src/LICENSE) | [Upstream](https://github.com/teribu/Hirimi-Library) |
 | OasisUI | [Read guide](OasisUI/README.md) | [library.lua](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/OasisUI/src/library.lua) | [LICENSE](OasisUI/src/LICENSE) | [Upstream](https://github.com/Mold53/OasisUI) |
 | FlowUI (external only) | [Read guide](FlowUI/README.md) | [Upstream source](https://github.com/deathstrat/FlowUI/blob/main/Source.luau) | Redistribution permission unverified | [Upstream](https://github.com/deathstrat/FlowUI) |
+| MacLib | [Read guide](MacLib/README.md) | [Library.luau](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/MacLib/source/Library.luau) | [LICENSE](MacLib/source/LICENSE) | [Upstream](https://github.com/biggaboy212/Maclib) |
+| VindUI Reborn (external only) | [Read guide](VindUI-Reborn/README.md) | [Archived source](https://raw.githubusercontent.com/Xyraniz/VaultUI/main/Libraries/VindUI-Reborn/source.lua) | Redistribution permission unverified | [Upstream](https://github.com/Skinny-yz/VVind-UI) |
 
 ## Fluent fork lineage
 
@@ -54,9 +56,12 @@ The former `LibraryName/Library.luau` paths have moved to `LibraryName/source/Li
 
 WindUI, Hirimi and OasisUI use `src/library.lua` and `src/LICENSE` within their respective directories instead of the `source/` layout above.
 
-FlowUI is an external reference only; no local source or license is provided.
+FlowUI and VindUI Reborn are external references only; no local source or license is provided for either.
 
 ## Source and attribution
+
+- MacLib: unmodified VaultUI source snapshot with the original project's MIT license.
+- VindUI Reborn: documented external reference to the VaultUI snapshot; redistribution permission unverified.
 
 - OasisUI: complete upstream v1.9.1 bundle with original MIT license.
 - FlowUI: restored OuroFlow source is referenced externally; redistribution permission is unverified.
