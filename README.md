@@ -13,6 +13,7 @@ A collection of hosted Roblox UI libraries with standalone, source-specific docu
 | Obsidian | [Read guide](Obsidian/README.md) | [Library.luau](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Obsidian/source/Library.luau) | [LICENSE](Obsidian/source/LICENSE) | [Upstream](https://github.com/deividcomsono/Obsidian) |
 | Mercury | [Read guide](Mercury/README.md) | [Library.luau](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Mercury/source/Library.luau) | [NOTICE.md](Mercury/source/NOTICE.md) | [Upstream](https://github.com/deeeity/mercury-lib) |
 | WindUI | [Read guide](WindUI/README.md) | [library.lua](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/WindUI/src/library.lua) | [LICENSE](WindUI/src/LICENSE) | [Upstream](https://github.com/Footagesus/WindUI) |
+| Hirimi | [Read guide](Hirimi/README.md) | [library.lua](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Hirimi/src/library.lua) | [LICENSE](Hirimi/src/LICENSE) | [Upstream](https://github.com/teribu/Hirimi-Library) |
 
 ## Fluent fork lineage
 
@@ -49,10 +50,11 @@ LibraryName/
 
 The former `LibraryName/Library.luau` paths have moved to `LibraryName/source/Library.luau`. Update existing loaders accordingly. The former `Soluna/` directory is now `Fluent-Soluna/`; its raw source URL has changed.
 
-WindUI uses `WindUI/src/library.lua` and `WindUI/src/LICENSE` instead of the `source/` layout above.
+WindUI and Hirimi use `src/library.lua` and `src/LICENSE` within their respective directories instead of the `source/` layout above.
 
 ## Source and attribution
 
+- Hirimi: complete upstream v1.0.0 release bundle with original MIT license; the optional addons are not included.
 - WindUI: complete unmodified upstream v1.6.66 bundle with original MIT license.
 - Fluent: original Dawid Scripts 1.1.0 modules assembled into a standalone bundle, rather than the exact release artifact.
 - Fluent-Soluna, Luna, Neverlose, Obsidian and Mercury: original hosted source snapshots, with source files unchanged during the directory move.
