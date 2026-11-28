@@ -2,6 +2,10 @@
 
 [Source](source/Library.luau) · [License](source/LICENSE) · [Original project](https://github.com/dawid-scripts/Fluent) · [Raw source](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Fluent/source/Library.luau)
 
+## Related fork
+
+[Fluent-Soluna](../Fluent-Soluna/README.md) is a fork of Fluent Renewed, which is itself a fork of this original Fluent library.
+
 ## Getting started
 
 This guide targets the exact hosted Dawid Scripts Fluent 1.1.0 source bundle. The loader requires a Luau client environment that provides HTTP loading and dynamic compilation; these are not ordinary Roblox Studio LocalScript APIs. Only run reviewed code in an authorized environment. All examples affect UI state only. External assets may still be required. The examples are source-reviewed, not runtime-tested.

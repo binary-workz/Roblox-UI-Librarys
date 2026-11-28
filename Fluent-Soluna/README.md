@@ -1,6 +1,18 @@
-# Soluna UI
+# Fluent-Soluna
 
-[Source](source/Library.luau) · [License](source/LICENSE) · [Original project](https://github.com/Soluna-Development/Library) · [Raw source](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Soluna/source/Library.luau)
+[Source](source/Library.luau) · [License](source/LICENSE) · [Original project](https://github.com/Soluna-Development/Library) · [Raw source](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Fluent-Soluna/source/Library.luau)
+
+## Project lineage
+
+Fluent-Soluna is a fork of [Fluent Renewed](https://github.com/ActualMasterOogway/Fluent-Renewed), which is itself a fork of the original [Fluent by Dawid Scripts](https://github.com/dawid-scripts/Fluent).
+
+```text
+Fluent (Dawid Scripts)
+└── Fluent Renewed
+    └── Fluent-Soluna (Soluna Development)
+```
+
+This repository uses the name Fluent-Soluna to distinguish this fork from original Fluent. The hosted source and original license are unchanged.
 
 ## Getting started
 
@@ -11,7 +23,7 @@ This guide targets the exact hosted Soluna snapshot. The loader requires a Luau 
 Copy this block as one script. Right Control minimizes; Right Shift destroys the menu. IDs (the first argument of stateful controls) must be unique.
 
 ```lua
-local UI = loadstring(game:HttpGet("https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Soluna/source/Library.luau"))()
+local UI = loadstring(game:HttpGet("https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Fluent-Soluna/source/Library.luau"))()
 local Window = UI:CreateWindow({
     Title = "My UI", SubTitle = "v1.0",
     TabWidth = 140, Size = UDim2.fromOffset(600, 440),
