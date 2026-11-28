@@ -1,30 +1,47 @@
 # Roblox UI Librarys
 
-A curated collection of mirrored Roblox UI library source files, credited to their original authors.
+A collection of hosted Roblox UI libraries with standalone, source-specific documentation. Choose a library below and follow its README to build a complete menu without searching elsewhere for basic API usage.
 
 ## Libraries
 
-| Library | Hosted source | Raw URL | Upstream |
-|---|---|---|---|
-| Fluent | [Library.luau](Fluent/Library.luau) | [Raw](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Fluent/Library.luau) | [dawid-scripts/Fluent](https://github.com/dawid-scripts/Fluent) |
-| Soluna | [Library.luau](Soluna/Library.luau) | [Raw](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Soluna/Library.luau) | [Soluna-Development/Library](https://github.com/Soluna-Development/Library) |
-| Luna | [Library.luau](Luna/Library.luau) | [Raw](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Luna/Library.luau) | [Nebula-Softworks/Luna-Interface-Suite](https://github.com/Nebula-Softworks/Luna-Interface-Suite) |
-| Neverlose | [Library.luau](Neverlose/Library.luau) | [Raw](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Neverlose/Library.luau) | [ImInsane-1337/neverlose-ui](https://github.com/ImInsane-1337/neverlose-ui) |
-| Obsidian | [Library.luau](Obsidian/Library.luau) | [Raw](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Obsidian/Library.luau) | [deividcomsono/Obsidian](https://github.com/deividcomsono/Obsidian) |
-| Mercury | [Library.luau](Mercury/Library.luau) | [Raw](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Mercury/Library.luau) | [deeeity/mercury-lib](https://github.com/deeeity/mercury-lib) |
+| Library | Documentation | Raw source | License / notice | Original project |
+|---|---|---|---|---|
+| Fluent | [Read guide](Fluent/README.md) | [Library.luau](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Fluent/source/Library.luau) | [LICENSE](Fluent/source/LICENSE) | [Upstream](https://github.com/dawid-scripts/Fluent) |
+| Soluna | [Read guide](Soluna/README.md) | [Library.luau](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Soluna/source/Library.luau) | [LICENSE](Soluna/source/LICENSE) | [Upstream](https://github.com/Soluna-Development/Library) |
+| Luna | [Read guide](Luna/README.md) | [Library.luau](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Luna/source/Library.luau) | [LICENSE](Luna/source/LICENSE) | [Upstream](https://github.com/Nebula-Softworks/Luna-Interface-Suite) |
+| Neverlose | [Read guide](Neverlose/README.md) | [Library.luau](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Neverlose/source/Library.luau) | [LICENSE-NOTICE.md](Neverlose/source/LICENSE-NOTICE.md) | [Upstream](https://github.com/ImInsane-1337/neverlose-ui) |
+| Obsidian | [Read guide](Obsidian/README.md) | [Library.luau](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Obsidian/source/Library.luau) | [LICENSE](Obsidian/source/LICENSE) | [Upstream](https://github.com/deividcomsono/Obsidian) |
+| Mercury | [Read guide](Mercury/README.md) | [Library.luau](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Mercury/source/Library.luau) | [NOTICE.md](Mercury/source/NOTICE.md) | [Upstream](https://github.com/deeeity/mercury-lib) |
 
-## Loading
+## Getting started
 
-Replace the library name in this URL with one of the hosted names above.
+1. Choose a library.
+2. Open its README and copy the complete starter menu.
+3. Customize the window, tabs, controls and callbacks using the individual examples.
+4. Use the documented unload method (the starter menus include Right Shift handlers).
+
+Each README includes the direct loader, complete starter menu, control examples, state and callbacks, appearance/configuration APIs when present, lifecycle and troubleshooting. API names and arguments differ between libraries.
 
 ```lua
-local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Fluent/Library.luau"))()
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Fluent/source/Library.luau"))()
 ```
 
-## Notes and licenses
+## Directory layout
 
-- Fluent: original Dawid Scripts 1.1.0 modules, assembled into a standalone bundle with a local module loader; not the exact upstream release artifact. Upstream credits include LinoriaLib, remote-spy, Acrylic, and the upstream bundler authors.
-- Soluna, Luna, Obsidian and Neverlose: upstream source snapshots; existing external asset or icon dependencies remain intact.
-- Mercury: original source by Deity and Abstract, mirrored on the repository owner's confirmation of redistribution permission. Upstream describes the project as open source; no standalone license file was found.
-- Available original license files and upstream attribution notices are retained. Keep them with redistributed copies. All rights remain with the respective authors.
-- Source files were retrieved and committed; Roblox runtime testing has not been performed. Review third-party code before executing it.
+```text
+LibraryName/
+├── README.md
+└── source/
+    ├── Library.luau
+    └── LICENSE or attribution notice
+```
+
+The former `LibraryName/Library.luau` paths have moved to `LibraryName/source/Library.luau`. Update existing loaders accordingly.
+
+## Source and attribution
+
+- Fluent: original Dawid Scripts 1.1.0 modules assembled into a standalone bundle, rather than the exact release artifact.
+- Soluna, Luna, Neverlose, Obsidian and Mercury: original hosted source snapshots, with source files unchanged during the directory move.
+- Available licenses and attribution notices are retained. Mercury's redistribution permission was confirmed by the repository owner; no standalone upstream license file was located. Neverlose retains its upstream MIT designation notice.
+- Some libraries fetch additional external icons or assets. Luna's snapshot is deprecated upstream. The guides were reviewed against the hosted source, but not executed in Roblox. Legacy teardown may not disconnect every internal event listener.
+- The loaders require an authorized Luau environment providing dynamic compilation and HTTP access; they are not ordinary Roblox Studio LocalScript code. Review third-party source before execution.
