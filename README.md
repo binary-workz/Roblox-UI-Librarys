@@ -12,6 +12,7 @@ A collection of hosted Roblox UI libraries with standalone, source-specific docu
 | Neverlose | [Read guide](Neverlose/README.md) | [Library.luau](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Neverlose/source/Library.luau) | [LICENSE-NOTICE.md](Neverlose/source/LICENSE-NOTICE.md) | [Upstream](https://github.com/ImInsane-1337/neverlose-ui) |
 | Obsidian | [Read guide](Obsidian/README.md) | [Library.luau](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Obsidian/source/Library.luau) | [LICENSE](Obsidian/source/LICENSE) | [Upstream](https://github.com/deividcomsono/Obsidian) |
 | Mercury | [Read guide](Mercury/README.md) | [Library.luau](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/Mercury/source/Library.luau) | [NOTICE.md](Mercury/source/NOTICE.md) | [Upstream](https://github.com/deeeity/mercury-lib) |
+| WindUI | [Read guide](WindUI/README.md) | [library.lua](https://raw.githubusercontent.com/binary-workz/Roblox-UI-Librarys/main/WindUI/src/library.lua) | [LICENSE](WindUI/src/LICENSE) | [Upstream](https://github.com/Footagesus/WindUI) |
 
 ## Fluent fork lineage
 
@@ -48,8 +49,11 @@ LibraryName/
 
 The former `LibraryName/Library.luau` paths have moved to `LibraryName/source/Library.luau`. Update existing loaders accordingly. The former `Soluna/` directory is now `Fluent-Soluna/`; its raw source URL has changed.
 
+WindUI uses `WindUI/src/library.lua` and `WindUI/src/LICENSE` instead of the `source/` layout above.
+
 ## Source and attribution
 
+- WindUI: complete unmodified upstream v1.6.66 bundle with original MIT license.
 - Fluent: original Dawid Scripts 1.1.0 modules assembled into a standalone bundle, rather than the exact release artifact.
 - Fluent-Soluna, Luna, Neverlose, Obsidian and Mercury: original hosted source snapshots, with source files unchanged during the directory move.
 - Available licenses and attribution notices are retained. Mercury's redistribution permission was confirmed by the repository owner; no standalone upstream license file was located. Neverlose retains its upstream MIT designation notice.
